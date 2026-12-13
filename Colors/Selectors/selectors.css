@@ -1,0 +1,81 @@
+*{
+    font-family: 'Courier New';
+    /* universal selectors */
+}
+
+h1,h3{
+    color: #b92b27;  
+}  /* element selector */
+
+#login{
+    background-color: white;
+}
+#signup{
+    background-color: #b92b27;
+    color: white;
+} /* id selector */
+
+.upvote{
+    background-color: green;
+}
+/* class selctor */
+p a{
+    color: purple;
+    background-color: yellow;
+} 
+/* decendent tag, we can also use decendents of class and id , "it selects all decendents not just direct decendents*/
+
+div > input{
+    background-color: goldenrod;
+    
+}
+/* child conbinatior tag, it only selects the direct decendents  */
+p + h3{
+    text-decoration: underline;
+}  
+.upvote+button{
+    background-color: blanchedalmond;
+}
+/* sibling combinator tag, it selects only the immediate siblings( note , its not parent child) */
+
+input[type="text"]{
+    color: red;
+}
+input[type="password"]{
+    color: blueviolet;
+}
+input[type]{
+    background-color: beige;
+}
+/* Attribute Selector, it selects elements besed on the presence or value of a given attribute( note- # and . are a attribute) */
+
+/* Pseudo Classes, */
+/* A keyword addded to a selector that specifies a special state of the selected element */
+/* 1.hover */
+button:hover{
+    background-color: pink;
+}
+h3:hover{
+    text-decoration: none;
+}
+/* avtive */
+button:active{
+    background-color: hotpink;
+}
+/* :checked (for  checkboxes and radio) */
+input[type="radio"]:checked +label{
+    color: chocolate;
+    
+}
+/* "Pseudo Elements", A keyword added to a selector that lets you style a specific part of the selected elements */
+/* ::first-letter */
+
+h1::first-letter{
+    color: darkblue;
+}
+p::first-line{
+    color: #b92b27;
+}
+p::selection{
+    background-color: bisque;
+}

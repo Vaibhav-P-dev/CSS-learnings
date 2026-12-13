@@ -1,0 +1,29 @@
+#mainTopic{
+    color: blue;
+}
+*{
+    text-align: center;
+}
+h1,h3,h5{
+    font-style: italic
+    ;
+}
+.content{
+    background-color: cornflowerblue 
+    ;
+    color: white;
+}
+button{
+    background-color: purple;
+    color: azure;
+}
+button:hover{
+    background-color: yellow;
+    color: blue;
+}
+h1::first-letter{
+    color: red;
+}
+input[type="checkbox"]:checked +label{
+    color: darkgreen;
+}
