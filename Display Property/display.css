@@ -1,0 +1,12 @@
+h2{
+    display: inline;
+    background-color: aqua;
+}
+span{
+    display: block;
+    background-color: aquamarine;
+
+}
+/* inline elements like span only support margin and padding :horizontally and not vertically , moreover it also does not support height and width */
+
+/* so if we want to apply all the above on inline elements without changing it to block element we need to use "display: inline block", this will apply all the the properties to a span without making it lose the charcterictics of a inline element. */

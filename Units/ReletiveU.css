@@ -1,0 +1,50 @@
+h1{
+    border: 2px solid black;
+    width: 50%;
+    /* "Percentage unit sets the value in relation the parent element" */
+} 
+#outer{
+    height: 200px;
+    width: 200px;
+    background-color: red;
+    margin: 50px;
+}
+#inner{
+    height: 50px;
+    width: 50px;
+    background-color: blue;
+    margin: 10%;
+}
+
+/* "Em"= Relative to font size of the parent when using text property like font-size and Relative to itself , in case of other properties like width */
+#outer1{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    background-color: blueviolet;
+    font-size: 20px;
+}
+#inner1{
+    height: 50px;
+    width: 50px;
+    background-color: blue;
+    font-size: 2em;
+    padding: 1em;
+}
+/* here we can inspect and observe that the font- size is 40px because it is relative to parent which is 20px and we used 2em (twice) */
+/* and similarly the padding is 40 px as it is Relative to itself which is 40px and as we used 1em( same) */
+
+/* "Drawback of em= snowballing", what happens is all the div are relative the parent ( just above element) and therfore if their are more than one parent child the value stats doubling or increaing with each child , so to avoid this we use Rem which is relative to the "Root" element (html)not the parent/self 
+ */
+ /* div{
+    font-size: 2em;
+ } */
+   /* Rem */
+
+section{
+    font-size: 40px;
+}
+.rem{
+    font-size: 2rem;
+}
+/* root element if always HTML(16px), so the rem is getting applied relative to HTML */
