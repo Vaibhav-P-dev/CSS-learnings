@@ -79,3 +79,69 @@ p::first-line{
 p::selection{
     background-color: bisque;
 }
+/* 1.:nth-child()
+
+Syntax:
+
+CSS */
+
+element:nth-child(n) {property:value;}
+
+
+
+/* Selects an element based on its position
+
+among all sibling elements inside its parent.
+
+Counts every element, regardless of its tag name.
+
+2. :nth-of-type()
+
+Syntax:
+
+CSS */
+
+element:nth-of-type(n) {property: value; }
+/* Selects an element based on its position among siblings of the same HTML tag type inside its parent.
+
+Counts only elements with the same tag name.
+
+3. Common values for both selectors
+
+Value Meaning
+
+odd
+
+1st, 3rd, 5th...
+
+even
+
+2nd, 4th, 6th...
+
+2n
+
+Every 2nd element
+
+3n
+
+Every 3rd element
+
+n+3
+
+3rd element onwards
+
+-n+3
+
+First 3 elements
+
+Remember:
+
+nth-child()
+
+nth-of-type()
+
+Counts all siblings.
+
+Counts only the same HTML
+
+element type. */

@@ -1,0 +1,12 @@
+div{
+    height: 200px;
+    width: 200px;
+    background-color: rgba(255, 0,0,0.5 );
+}
+/* so the a in rgba is Alpha which is between 0 to 1 in decimal and it determines the "OPACITY" of the color. */
+
+#opacity{
+    background-color: aqua;
+    opacity: 0.5;
+}
+/* Opacity rather than changing the opacity of the color only it changes the opacity of the whole element, whcih we can observer with the button here */

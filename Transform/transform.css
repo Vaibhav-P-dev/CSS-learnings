@@ -1,0 +1,40 @@
+section{
+    margin-top: 100px;
+
+}
+div{
+    width: 200px;
+    height: 80px;
+    text-align: center;
+    background-color: blueviolet;
+    margin: 10px;
+}
+div:nth-of-type(2n){
+    background-color: yellow;
+}
+div:nth-last-of-type(3n){
+    background-color: aqua;
+}
+/* Transform rotate*/
+#one{
+    transform: rotate(45deg);
+}
+/* Types of scale - scale( x,y) , scaleX(), sacleY() */
+#two{
+    transform: scale(0.5);
+}
+/* Transform Translate - it moves the element along x and y axis*/
+#three{
+    transform: translate(20px,30px);
+}
+/* translateX() - only along x axis */
+/* translateY() - only along y axis */
+/* translate( - )- if we want to move reverse in x or y */
+
+/* SKEW */
+#four{
+    transform:skew(30deg);
+}
+#five{
+    transform: rotate(30deg) scale(0.75) translateX(40px);
+}
