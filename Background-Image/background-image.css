@@ -1,0 +1,27 @@
+.box1{
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+    margin: 20px;
+   background-image: url(bg.jpg);
+   background-size: contain;
+   /* contian= it repeats the image if the box is bigger */
+}
+.box2{
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+    margin: 20px;
+   background-image: url(bg.jpg);
+   background-size: cover;
+    /* cover= it crops the image to fit the box */
+}
+.box3{
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+    margin: 20px;
+   background-image: url(bg.jpg);
+   background-size: auto;
+}
+/* }  auto= it streaches the image */

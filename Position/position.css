@@ -1,0 +1,47 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    text-align: center;
+    border: 3px solid black;
+    margin: 10px;
+    display: inline-block;
+}  
+/* static= no change in position  */
+#static{
+    background-color: aqua;
+    position: static;left: 100px;
+    top: 100px;
+
+}
+/* relative= the element changes its position relative to its previous positon on the screen */
+#relative{
+    background-color: aqua;
+    position: relative;left: 100px;
+    top: 100px;
+
+}
+/* absolute= the element changes its position relative to the nearest "positoned" ansester otherwise if the ansester is not positioned it changes relative to the body which starts from the top left corner of the screen  and no space is created for the absolute element in the document, that why we can see that after the 2nd div went up the 3rd div took its position */
+#absolute{
+    background-color: aqua;
+    position: absolute;left: 100px;
+    top: 100px;
+
+}
+/* fixed= its same as absolute just that it fixes the element on the screen, despite scrolling the element stays fixed ,( useful for nav bars) */
+#fixed{
+    background-color: rgb(157, 255, 0);
+    position: fixed;left: 100px;
+    top: 100px;
+
+}
+/* intially it behaves like a static element but when the element reaches it position it sticks. */
+#sticky{
+    background-color: rgb(157, 255, 0);
+    position: sticky;
+    bottom: 100px;
+
+}
+
+
+
