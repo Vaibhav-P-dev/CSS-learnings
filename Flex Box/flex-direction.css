@@ -1,0 +1,59 @@
+#container{
+    height: 300px;
+    width: 80%;
+    background-color: azure;
+    margin: 10px auto;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;  /*  default direction is row */
+    justify-content: flex-start;  /* defaut is flex-start */
+    flex-wrap: wrap;  /* ( remove wrap before revising the above two) */
+    align-items: flex-end;
+   /* remember if the dimentions of the elements of iside the contioner are smaller than that of the container than no changes , but they are larger than upon using flex the dimentions of the elements gets ignored and they take take up size that is just enough to fill the container and not get overflown */
+}
+
+h1{
+    text-align: center;
+}
+#container div{
+    height: 50px;
+    width: 300px;
+    color: white;
+    text-align: center;
+    font-size: 1.5em;
+}
+/* 1. "Flex-direction" ( decides the order of the flex items in the flex container) */
+/* It sets how flex items are placed in the flex container, along which axis and direction.
+
+flexbox-direction: row; main axis, left to right
+
+flexbox-direction: row-reverse; main axis, right to left
+
+flexbox-direction: column; main axis, top to bottom
+
+flexbox-direction: column-reverse; ma axls, bottom to top */
+
+/* 2."Justify-content"= 
+Tells how the browser distributes space between and around content items along the "main-axis"
+
+justify-content: flex-start;  ( start of the main axis)
+
+justify-content: flex-end: ( end of the main axis)
+
+justify-content: center: ( center of the main axis)
+
+justify-content: space-between; ( all the extra space along the main axis goes between the flex items)
+
+justify-content: space-around; ( all the extra space goes betweena and half of the space thats between two itmes goes at the star and the end) */
+
+/* justify-content: space-evenly; ( all the space gets evenly distribited) */
+
+/* 3. "Flex Wrap"
+
+Sets whether flex items are forced onto one line or can wrap onto multiple lines if the dimentions of the flex items excedes the dimentions of the flex container , therefore when applied , it rather than decreasing the dimentions of the itmes to contain in the same main axis ,it lets the itmes have their original size and wraps them around the next main axis.
+
+fiex-wrap: nowrap;  ( default)
+
+• flex-wrap: wrap;   
+
+fiex-wrap: wrap-reverse;  ( make the items wrap along the "cross" axis rather than the main axis) */
