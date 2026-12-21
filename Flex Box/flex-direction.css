@@ -7,9 +7,20 @@
     display: flex;
     flex-direction: row;  /*  default direction is row */
     justify-content: flex-start;  /* defaut is flex-start */
-    flex-wrap: wrap;  /* ( remove wrap before revising the above two) */
-    align-items: flex-end;
+     /* flex-wrap: wrap;  ( remove wrap before revising the above two) */
+    /* align-items: flex-end; */
+    align-content: flex-start;
+
    /* remember if the dimentions of the elements of iside the contioner are smaller than that of the container than no changes , but they are larger than upon using flex the dimentions of the elements gets ignored and they take take up size that is just enough to fill the container and not get overflown */
+}
+#orange{
+    /* align-self: flex-end; */
+    flex-grow: 1;
+}
+#blue{
+    /* flex-basis: 50px; */
+    flex-grow: 3;
+    /* max-width: 150px; */
 }
 
 h1{
@@ -17,7 +28,7 @@ h1{
 }
 #container div{
     height: 50px;
-    width: 300px;
+    width: 50px;
     color: white;
     text-align: center;
     font-size: 1.5em;
@@ -57,3 +68,61 @@ fiex-wrap: nowrap;  ( default)
 • flex-wrap: wrap;   
 
 fiex-wrap: wrap-reverse;  ( make the items wrap along the "cross" axis rather than the main axis) */
+
+/* 4.Align Items
+
+Distributes our group of  items along the cross axis, 
+
+align-item: flex-start; (default)
+
+align-item: flex-end; ( bottom-up )
+
+align-item: center;
+
+align-item:  baseline; the content/text aligns at same line; */
+
+/* 5.Align Content
+
+it sets the distribution of space between and around content items along a flexbox's cross-axis , just like justify content which did along main axis.
+
+align-content: flex-start/ flex-end/ center
+
+align-content: space-between / space-around/ evenly
+
+• align-content: baseline; */
+
+/* 6. Align Self
+
+Aligns an  "indivisual" item along the cross axis
+
+• align-self: flex-start;
+
+• align-self: flex-end;
+
+align-self: center;
+
+align-self: baseline; */
+
+/* 7. Flex sizing ( for intial flex items)
+
+- flex-basis- it sets the initial main size of a flex item.( default,= 100px)
+- flex-grow- it specifies how mcuh of the flex container's remaining space should be assigned to a indivisual flex item along the "main axis", which is called main size. ( if two items have same value of flex grown or shrink than they share equal gorwth or shrink by distributing the space between them)   (flex-grow:1 default)
+- flex-shrink- it sets the flex shrink factor of a flex item. */
+
+/* 8. Flex Shorthand
+
+flex-grow | flex-shrink | flex-basis
+
+flex: 2 2 100px;
+
+flex-grow | flex-basis
+
+flex: 2 100px;
+
+flex-grow (unitless)
+
+flex: 2;
+
+flex-basis
+
+flex:100px ( if with unit) */
