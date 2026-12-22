@@ -1,0 +1,63 @@
+.box{ 
+    height: 100px;
+    width: 300px;
+    background-color: pink;
+    /* animation-name: fontAnimation; */
+    /* animation-name: color; */
+    /* animation-name: widthAnimate;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+    animation-direction: normal; */
+     animation: percentageAnimate 3s ease-in 0s infinite normal;  /*( short hand) */
+}
+@keyframes widthAnimate {
+    from{
+        width: 10px;
+         background-color: aqua;
+    }
+    to{
+        width: 400px;
+    background-color: blue; 
+    border-radius: 10px;
+    
+    padding-left: 20px;
+  }
+        
+}
+@keyframes percentageAnimate {
+    0%{
+        background-color: azure;
+    }
+    50%{
+        background-color: aqua;
+    }
+    80%{
+        background-color: yellow;
+    }
+    100%{
+        background-color: blue;
+    }
+}
+@keyframes fontAnimation {
+    from{ font-size: 2px;}
+    to {font-size: 40px;}
+}
+@keyframes color {
+     from{
+        background-color: aqua;
+     }
+     to{
+            background-color: blue;
+        }
+    
+}
+
+
+/* 
+Aniamtion short-hand,
+
+animation: name duration timing-function delay iteration count direction */
+
+moreover we can define our keyframes in terms of from and to / percentages

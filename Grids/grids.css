@@ -12,11 +12,13 @@
       column-gap: 10px;
       row-gap: 10px;   ( for both) */
        grid-gap: 10px 20px;  /*( short hand for both if want different) */
+       justify-items: center;
+       align-items: start;
     
 }
 .item{
-    /* width: 100px;     
-    height: 50px; */
+    width: 100px;     
+    height: 20px;
     /* if we dont give the gird items dimentions , then they automatically gets the dimentions of the their grid contianer. */
     background-color: greenyellow;
     border: 2px solid black;
@@ -27,9 +29,11 @@
     grid-column-end: 3; */
      grid-column:1/3 ;  /*(short hand) */
      /* grid-column: 1/span 3; ( same as above , here span _ means no of column after colum 1 ) */
+     justify-self: end;
 }
 .two{
     grid-row: 1/3;
+    align-self: self-end;
 }
 
 
@@ -50,3 +54,11 @@ Grid Template,
 /* Grid-Rows/Columns
 
 1. grid-row/columns: start/end; */
+
+/* Some properties,
+
+1. justify-items/self ( to position the items/item inside its/their cell "Horizontally")
+2. align-items/self ( to position the items/item inside its/their cell "Vertically")
+3. place-items ( to position the items inside their cell verti and hori at the same time if the both the values are same)
+4. place-self( same as above but for individual items)
+5.dispaly: inline-grid/flex ( this makes them behave like a inline element) */
