@@ -38,6 +38,10 @@ p + h3{
 }
 /* sibling combinator tag, it selects only the immediate siblings( note , its not parent child) */
 
+/* .upvote~button{
+  ( ~= subsequent sibling combinator, it selects all the matching sibling elements that come after the first element , even if they are not directly adjacent) */
+
+
 input[type="text"]{
     color: red;
 }

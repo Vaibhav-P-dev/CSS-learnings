@@ -28,7 +28,7 @@ div{
     top: 100px;
 
 }
-/* fixed= its same as absolute just that it fixes the element on the screen, despite scrolling the element stays fixed ,( useful for nav bars) */
+/* fixed= its same as absolute just that it fixes the element on the screen ( that is relative to the screen), despite scrolling the element stays fixed ,( useful for nav bars) */
 #fixed{
     background-color: rgb(157, 255, 0);
     position: fixed;left: 100px;
