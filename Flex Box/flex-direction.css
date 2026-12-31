@@ -33,6 +33,9 @@ h1{
     text-align: center;
     font-size: 1.5em;
 }
+
+/* flex:1 ( it gives the element all the unoccupied space left which is not taken by and other element inside a flex box container) */
+
 /* 1. "Flex-direction" ( decides the order of the flex items in the flex container) */
 /* It sets how flex items are placed in the flex container, along which axis and direction.
 
